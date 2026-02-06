@@ -3,12 +3,12 @@
 
 ---
 
-## 🚀 About Me
-- 💻 I build **scalable full-stack web apps**
-- 📱 Passionate about **mobile app development**
-- 🎮 Exploring **game development** using Unity
-- ☁️ Learning **Azure**, microservices & distributed systems
-- 🎯 Goal: Become a world-class systems architect
+##  About Me
+-  I build **scalable full-stack web apps**
+-  Passionate about **mobile app development**
+-  Exploring **game development** using Unity
+-  Learning **Azure**, microservices & distributed systems
+-  Goal: Become a world-class systems architect
 
 ---
 
